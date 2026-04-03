@@ -5,7 +5,6 @@ import { useNavigate, Link } from 'react-router-dom';
 import { toast } from 'react-toastify';
 
 export default function Login() {
-  // Pre-filled with our static test credentials!
   const [formData, setFormData] = useState({ email: 'test@gmail.com', password: '123456' });
   const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
@@ -21,8 +20,8 @@ export default function Login() {
       setTimeout(() => {
         localStorage.setItem('token', 'offline-dummy-token-12345');
         localStorage.setItem('username', 'TestUser');
-        window.location.href = '/feed'; // Force reload to update App state
-      }, 800); // 800ms delay to make it feel real
+        window.location.href = '/feed'; 
+      }, 800); 
     } else {
       toast.error('Offline Mode: Please use the default test credentials');
       setLoading(false);

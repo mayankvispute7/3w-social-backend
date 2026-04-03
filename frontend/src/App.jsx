@@ -18,12 +18,12 @@ function App() {
       <ToastContainer position="top-center" autoClose={2000} hideProgressBar theme="colored" />
       <Router>
         <Layout>
-          <Routes>
-            <Route path="/" element={isAuthenticated ? <Navigate to="/feed" /> : <Navigate to="/login" />} />
-            <Route path="/login" element={<Login />} />
-            <Route path="/signup" element={<Signup />} />
-            <Route path="/feed" element={isAuthenticated ? <Feed /> : <Navigate to="/login" />} />
-          </Routes>
+         <Routes>
+          <Route path="/" element={isAuthenticated ? <Navigate to="/feed" /> : <Navigate to="/login" />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/signup" element={<Signup />} />
+          <Route path="/feed" element={isAuthenticated ? <Feed /> : <Navigate to="/login" />} />
+        </Routes>
         </Layout>
       </Router>
     </ThemeProvider>
